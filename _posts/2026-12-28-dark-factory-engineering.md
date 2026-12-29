@@ -105,7 +105,9 @@ available. Every day I work on writing issues, researching bugs, and communicati
 
 Once the system is in place, code descriptions map directly to existing schemas and actions. A patch is just pointed out, and a requirement that needs an outcome to be updated is easy to describe.
 
-Specification in, work done, feature released.
+Specification in, work done, feature released. The point about my Dark Factory is mainly about how you probably don't need a $1000 a month
+Anthropic account, an agent orchestration layer, and a paid tool to manage issues. It can be ran with any computer that has cron jobs. All you
+need is good prompts, well defined skills, a knowledgebase, and writing skill.
 
 # More Responsibilities, So What?
 
